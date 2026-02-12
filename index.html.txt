@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>mis_graficos</title>
+</head>
+<body>
+  <h1>graficos</h1>
+
+  <img src="grafico_1.jpg" width="600"><br><br>
+  <img src="grafico_2.jpg" width="600"><br><br>
+  <img src="grafico_3.jpg" width="600">
+  <img src="grafico_4.jpg" width="600">
+
+</body>
+</html>
